@@ -1,0 +1,43 @@
+.app-container {
+  background-color: #ffffff;
+  height: 200px;
+  width: 200px;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+  text-align: center;
+  list-style-type: none;
+}
+
+.images {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+}
+
+.app-name {
+  color: #1e293b;
+  font-size: 20px;
+  font-family: 'Bree Serif';
+  font-weight: 600;
+}
+
+@media screen and (min-width: 768px) {
+  .app-name {
+    font-size: 25px;
+  }
+
+  .app-container {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 767px) {
+  .app-name {
+    font-size: 15px;
+  }
+
+  .app-container {
+    flex-wrap: nowrap;
+  }
+}
+
